@@ -10,19 +10,6 @@ venv/
 env/
 ENV/
 
-# Data files (keep structure, ignore CSVs)
-data/*.csv
-*.csv
-
-# Results - Keep figures for README, ignore everything else
-results/models/*.pkl
-results/metrics/*.csv
-results/metrics/*.txt
-results/predictions/*.csv
-
-# KEEP THESE: Visualization images for README
-!results/figures/*.png
-
 # IDE
 .vscode/
 .idea/
@@ -35,7 +22,6 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
 
 # Keep directory structure
 !.gitkeep

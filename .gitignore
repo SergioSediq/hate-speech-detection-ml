@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Data files (keep structure, ignore CSVs)
+data/*.csv
+*.csv
+
+# Results - Keep figures for README, ignore everything else
+results/models/*.pkl
+results/metrics/*.csv
+results/metrics/*.txt
+results/predictions/*.csv
+
+# KEEP THESE: Visualization images for README
+!results/figures/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Keep directory structure
+!.gitkeep
